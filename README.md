@@ -1,5 +1,7 @@
 # FTSK - GUI
 
+![FTSK Logo](./media/FTSK_icon.svg)
+
 `FTSK - Fast Task` is Free and Open-Source Software (FOSS) that lets you manage your tasks efficiently. It is fast, lightweight, clutter-free, versatile, and powered by `Fortran`. Tasks are stored as simple `.json` files using [json-fortran](https://github.com/jacobwilliams/json-fortran). This version (`ftsk-gui`) comes with a Graphical User Interface (GUI) built with [qt-fortran](https://github.com/jacobwilliams/qt-fortran) (Qt 6). Installing this package will automatically install the underlying task manager engine`ftsk`. 
 
 
