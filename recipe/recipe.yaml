@@ -1,0 +1,63 @@
+# Conda package ftsk-gui. fpm fetches the Fortran library ftsk from its own
+# repository (see fpm.toml; its tag must exist), and the package ftsk is
+# installed with it, so the command ftsk is available as well.
+#
+#   pixi exec rattler-build build --recipe ftsk-gui/recipe/recipe.yaml -c conda-forge
+#
+# Upload and release: see .github/workflows/channel.yml. Keep the version the
+# same as in fpm.toml.
+
+schema_version: 1
+
+context:
+  version: "0.1.0"
+
+package:
+  name: ftsk-gui
+  version: ${{ version }}
+
+source:
+  # this repository (the recipe is in its recipe folder)
+  - path: ..
+    target_directory: ftsk-gui
+
+build:
+  number: 0
+  script:
+    - if: unix
+      then: |
+        export FPM_FC="$FC" FPM_CC="$CC" FPM_CXX="$CXX"
+        # the OpenGL headers of libgl-devel are in $PREFIX/include
+        export FPM_CXXFLAGS="-I$PREFIX/include"
+        cd ftsk-gui
+        fpm update
+        python build/dependencies/qt-fortran/tools/fpm_qt.py install --prefix "$PREFIX"
+
+requirements:
+  build:
+    - ${{ compiler('fortran') }}
+    - ${{ compiler('c') }}
+    - ${{ compiler('cxx') }}
+    - fpm >=0.13
+    - git
+    - python
+    - pkg-config
+  host:
+    - qt6-main >=6.7
+    - if: linux
+      then: libgl-devel
+  run:
+    - qt6-main >=6.7
+    - ftsk >=0.5.0
+
+tests:
+  # the window needs a display, so it is not started here
+  - package_contents:
+      bin:
+        - ftsk-gui
+
+about:
+  homepage: https://github.com/sebastian-mutz/ftsk-gui
+  license: MIT
+  license_file: ftsk-gui/LICENCE.md
+  summary: Graphical interface (Qt) for ftsk
