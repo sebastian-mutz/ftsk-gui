@@ -168,7 +168,7 @@ All versions of `FTSK` (`ftsk`, `ftsk.tui` and `ftsk-gui`) share the same style 
 To skip building, install the ready-made package from the channel:
 
 ```sh
-pixi global install -c https://prefix.dev/channels/@sebastian-mutz/feather-forge/ -c conda-forge ftsk-gui
+pixi global install -c https://prefix.dev/sebastian-mutz/feather-forge/ -c conda-forge ftsk-gui
 ```
 
 ### Build, Run and Install (Pixi)
