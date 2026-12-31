@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="43.6744mm"
+   height="43.673878mm"
+   viewBox="0 0 43.6744 43.673878"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="FTSK.svg"
+   inkscape:export-filename="../logo/FTSK_dark.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.1622483"
+     inkscape:cx="483.97577"
+     inkscape:cy="343.30015"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="43.6744"
+       height="43.673878"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-95.181499,-113.98758)">
+    <path
+       id="rect2414-6-2"
+       style="fill:#734f96;fill-opacity:1;stroke:#999999;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 103.61796,114.48759 c -4.396858,0 -7.936462,3.5396 -7.936462,7.93646 V 149.225 c 0,4.39686 3.539604,7.93647 7.936462,7.93647 h 11.78223 c 0.85505,-1.51814 3.04148,-6.16483 2.47479,-13.17594 -0.54612,-6.75667 -6.39273,-17.97424 -0.33022,-21.57491 5.28005,-3.13595 7.63676,0.51108 8.84339,2.32647 0.71728,1.07914 2.43619,0.32509 4.50929,3.13262 -4.05004,-1.07131 -7.72601,1.17479 -6.11901,7.44193 2.01111,8.95298 9.41884,9.9572 13.57747,10.54096 v -23.42855 c 0,-4.39686 -3.54012,-7.93646 -7.93699,-7.93646 z" />
+    <ellipse
+       style="fill:#734f96;fill-opacity:1;stroke-width:0.647874"
+       id="path1-0"
+       cx="120.89187"
+       cy="125.28642"
+       rx="1.4688635"
+       ry="1.3586987" />
+  </g>
+</svg>

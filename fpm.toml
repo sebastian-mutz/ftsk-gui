@@ -1,0 +1,28 @@
+name = "ftsk-gui"
+version = "0.1.0"
+license = "MIT"
+author = "Sebastian G. Mutz"
+maintainer = "sebastian@mutz.science"
+description = "Graphical interface (Qt) for ftsk (Fast Task)"
+
+[build]
+auto-executables = true
+auto-tests = false
+auto-examples = false
+module-naming = false
+# the C++ shim of qt-fortran needs the Qt settings of tools/fpm_qt.py (see README.md)
+
+[install]
+library = false
+test = false
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+
+[dependencies]
+# ftsk (with json-fortran) is fetched from its own repository
+#ftsk = { git = "https://github.com/sebastian-mutz/ftsk.git"} #, tag = "v0.5.0" }
+ftsk = { git = "https://github.com/sebastian-mutz/ftsk.git", branch = "main" }
+qt-fortran = { git = "https://github.com/jacobwilliams/qt-fortran" }
