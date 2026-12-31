@@ -237,3 +237,8 @@ The creation of `ftsk-gui` was LLM supported.
 `FTSK-GUI` currently work on Linux distributions and macOS.
 
 
+### Technology
+
+Modern `Fortran`, [json-fortran](https://github.com/jacobwilliams/json-fortran), [qt-fortran](https://github.com/jacobwilliams/qt-fortran), [Fortran Package Manager](https://github.com/fortran-lang/fpm)
+
+![FTSK Logo](./media/powered_by_Fortran_wide.png)
